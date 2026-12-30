@@ -1,0 +1,40 @@
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n, credit, totalCredits = 0;
+    float grade, totalGradePoints = 0;
+    float GPA, CGPA;
+
+    cout << "Enter number of courses: ";
+    cin >> n;
+
+    for (int i = 1; i <= n; i++)
+    {
+        cout << "\nCourse " << i << endl;
+
+        cout << "Enter grade point: ";
+        cin >> grade;
+
+        cout << "Enter credit hours: ";
+        cin >> credit;
+
+        totalGradePoints += grade * credit;
+        totalCredits += credit;
+
+        cout << "Grade Point: " << grade << endl;
+        cout << "Credit Hours: " << credit << endl;
+    }
+
+    GPA = totalGradePoints / totalCredits;
+    CGPA = GPA;
+
+    cout << "\nTotal Credits = " << totalCredits;
+    cout << "\nTotal Grade Points = " << totalGradePoints;
+    cout << "\nSemester GPA = " << GPA;
+    cout << "\nOverall CGPA = " << CGPA;
+
+    return 0;
+}
